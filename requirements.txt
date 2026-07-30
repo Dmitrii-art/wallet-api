@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy>=2.0.0
+databases
+asyncpg
+pydantic
+pytest
+pytest-asyncio
+httpx
